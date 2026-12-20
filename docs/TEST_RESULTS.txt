@@ -1,0 +1,13 @@
+python3 -m unittest discover -s tests -v
+test_duplicate_start (test_integration.Integration.test_duplicate_start) ... ok
+test_invalid_directory (test_integration.Integration.test_invalid_directory) ... ok
+test_missing_executable (test_integration.Integration.test_missing_executable) ... ok
+test_real_events_and_restart (test_integration.Integration.test_real_events_and_restart) ... ok
+test_removed_directory (test_integration.Integration.test_removed_directory) ... ok
+test_unexpected_exit (test_integration.Integration.test_unexpected_exit) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.043s
+
+OK
+GUI smoke test passed
